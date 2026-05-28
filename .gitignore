@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+index.json
+eval_output.txt
+.pytest_cache/
+.DS_Store
+
+# Don't push the assessment brief back to ASOS
+*.docx

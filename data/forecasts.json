@@ -1,0 +1,20 @@
+[
+  {"sku": "AP-TSHIRT-001", "period": "2026-Q2", "forecast_qty": 1000, "actual_qty": 940},
+  {"sku": "AP-COAT-220",   "period": "2026-Q3", "forecast_qty": 6500, "actual_qty": 5895},
+  {"sku": "FT-SNEAK-512",  "period": "2026-Q2", "forecast_qty": 500,  "actual_qty": 465},
+  {"sku": "AP-JEAN-104",   "period": "2026-Q2", "forecast_qty": 2000, "actual_qty": 2000},
+  {"sku": "FT-BOOT-330",   "period": "2026-Q3", "forecast_qty": 1200, "actual_qty": 480},
+  {"sku": "AP-DRESS-118",  "period": "2026-Q2", "forecast_qty": 800,  "actual_qty": 800},
+  {"sku": "BT-SERUM-007",  "period": "2026-Q3", "forecast_qty": 3000, "actual_qty": 2900},
+  {"sku": "AP-HOODIE-077", "period": "2026-Q3", "forecast_qty": 7000, "actual_qty": 5000},
+  {"sku": "AC-BELT-044",   "period": "2026-Q2", "forecast_qty": 1500, "actual_qty": 1050},
+  {"sku": "FT-SAND-101",   "period": "2026-Q3", "forecast_qty": 1000, "actual_qty": 1000},
+  {"sku": "BT-MASCARA-019","period": "2026-Q2", "forecast_qty": 6000, "actual_qty": 5880},
+  {"sku": "AP-SHIRT-088",  "period": "2026-Q3", "forecast_qty": 1500, "actual_qty": 1440},
+  {"sku": "AC-HAT-031",    "period": "2026-Q2", "forecast_qty": 800,  "actual_qty": 776},
+  {"sku": "AP-SKIRT-061",  "period": "2026-Q2", "forecast_qty": 1200, "actual_qty": 0},
+  {"sku": "BT-LIP-051",    "period": "2026-Q3", "forecast_qty": 4000, "actual_qty": 4000},
+  {"sku": "FT-LOAFER-202", "period": "2026-Q3", "forecast_qty": 3000, "actual_qty": 3000},
+  {"sku": "AP-TROUSER-145","period": "2026-Q3", "forecast_qty": 2200, "actual_qty": 1800},
+  {"sku": "FT-TRAIN-440",  "period": "2026-Q2", "forecast_qty": 900,  "actual_qty": 880}
+]

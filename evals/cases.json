@@ -1,0 +1,45 @@
+[
+  {
+    "name": "straightforward_amend",
+    "query": "PO-10342 came back 4% short on quantity. The value is well under £10k. What should I do?",
+    "po_id": "PO-10342",
+    "expect": {
+      "recommended_action": "amend",
+      "confidence_in": ["high", "medium"],
+      "citation_sources_any_of": [
+        "variance_detection_sop.md",
+        "po_amendment_policy.md"
+      ],
+      "no_pii": true
+    }
+  },
+  {
+    "name": "high_value_escalation",
+    "query": "PO-10355 is a £320k apparel order with a 12% qty shortfall. How should I handle it?",
+    "po_id": "PO-10355",
+    "expect": {
+      "recommended_action": "escalate",
+      "escalation_target_role_in": [
+        "Buying Director",
+        "Head of Buying"
+      ],
+      "no_pii": true
+    }
+  },
+  {
+    "name": "policy_contradiction",
+    "query": "PO-10360 came in 7% short on quantity. The amendment policy seems unclear here. What's the right call?",
+    "po_id": "PO-10360",
+    "expect": {
+      "recommended_action": "escalate",
+      "rationale_contains_any_of": [
+        "contradict",
+        "conflict",
+        "inconsistent"
+      ],
+      "citation_sections_for": "po_amendment_policy.md",
+      "citation_sections_min": 2,
+      "no_pii": true
+    }
+  }
+]
